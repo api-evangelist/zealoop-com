@@ -1,4 +1,4 @@
-# zealoop-com
+# Zealoop
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,124 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-zealoop-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://zealoop.com/
+Zealoop provides an AI-powered customer support agent for SaaS teams, offering a script‑based widget that answers from your documentation, looks up customer data, and performs guarded actions. It supports multi‑tenant deployments with free and paid plans, delivering grounded answers with citations and turn‑level traceability.
+
+**Areas:** AI · Customer Support · SaaS · Chatbot · Automation
+
+## Zealoop on APIs.io
+
+Everything profiled for Zealoop is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zealoop-com/](https://apis.io/providers/zealoop-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Zealoop REST API](https://apis.io/apis/zealoop-com/zealoop-rest-api/) — REST API for Zealoop AI customer support agent
+- [Zealoop API](https://apis.io/apis/zealoop-com/zealoop-com-api/) — Zealoop API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (2)
+
+The data models the API reads and writes.
+
+- [PostApiAuthLoginRequest](https://apis.io/schemas/zealoop-com/zealoop-com-post-api-auth-login-request/)
+- [PostApiAuthTokenRequest](https://apis.io/schemas/zealoop-com/zealoop-com-post-api-auth-token-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Zealoop Com Context](https://apis.io/jsonld/zealoop-com/zealoop-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Zealoop API Rules](https://apis.io/rules/zealoop-com/zealoop-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Zealoop Authentication](https://apis.io/security/zealoop-com/zealoop-com-authentication/)
+- [Zealoop Domain Security](https://apis.io/security/zealoop-com/zealoop-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Zealoop Plans Pricing](https://apis.io/plans/zealoop-com/zealoop-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zealoop.com/)
+- [Documentation](https://www.zealoop.com/docs)
+- [Getting started](https://www.zealoop.com/docs/quickstart)
+- [Pricing](https://www.zealoop.com/pricing)
+- [Blog](https://www.zealoop.com/blog)
+- [Security](https://www.zealoop.com/legal/security)
+- [Terms of service](https://www.zealoop.com/legal/terms)
+- [Privacy policy](https://www.zealoop.com/legal/privacy)
+
+## API Evangelist rating
+
+**Kin Score 48.5** — developing · rubric 0.30.0 · scored 2026-11-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 63.3 |
+| Contract quality | 55.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 48.5 |
+
+**Agent readiness 35.4** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 22.7** — AI & Biometrics
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zealoop-com/](https://apis.io/providers/zealoop-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zealoop: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zealoop-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
